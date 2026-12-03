@@ -1,12 +1,14 @@
 id = "hallgarthcars"
 name = "Hallgarth's Cars"
-version = "0.1.4"
+version = "0.1.6"
 # the JERICHO interface (SDK) this mod is built against
 interface = 3
 author = "Hallgarth, Njurse; thanks Commando52Colton"
-description = "Hallgarth's Pontiac Firebird as a BAKE car bank (HALLCHCG): the updated Firebird model with its own paint pages, wheels and sounds. Clean, damaged and low LODs. Enable and play: carhacks registers the bank on its own (JERICHO 0.13.4+). Older games: add banks/hallchcg/cities.ini to JERICHO/CONFIG/cities.ini."
-# data-only vehicle pack: no DLL, nothing compiled (no runtime = "dll")
+description = "Hallgarth's Pontiac Firebird as a BAKE car bank (HALLGRTH): the updated Firebird model with its own paint pages, wheels and sounds. Clean, damaged and low LODs. Enable and play: carhacks registers the bank on its own (JERICHO 0.13.4+)."
+# Data-only vehicle pack: installed under MODS/ with banks/, but never compiled
+# into the exe and never loaded as a DLL.
+runtime = "data"
 dependencies = ["carhacks"]
-# packbanks (carhacks 0.2.7+) registers HALLCHCG only when this mod is enabled
+# packbanks (carhacks) registers HALLGRTH only when this mod is enabled
 # (modlist.ini: hallgarthcars = 1). Players turn it on under Mods; leave this false.
 default-enabled = false

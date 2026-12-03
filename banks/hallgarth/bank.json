@@ -1,0 +1,25 @@
+{
+  "city": "HALLGRTH",
+  "lev": "build/HALLGRTH.LEV",
+  "lcf": "build/HALLGRTH.LCF",
+  "build_dir": "build",
+  "manifest": "HALLGRTH.json",
+  "declare": {
+    "scale": 1.0,
+    "schema": 1,
+    "name": "HALLGRTH",
+    "donor": {
+      "city": "CHICAGO"
+    },
+    "order": [
+      {
+        "slot": 1,
+        "car": "HALLGRTH_model1"
+      }
+    ],
+    "palette_from_pages": true,
+    "cars": {
+      "HALLGRTH_model1": "cars/HALLGRTH_model1/handling.json"
+    }
+  }
+}
